@@ -1,0 +1,551 @@
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f6f7fc;
+  color: #25264f;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+  background: linear-gradient(135deg, #292b63, #5148c8);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(41, 43, 99, 0.15);
+}
+
+.navbar h2 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #d4d0ff;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+header {
+  text-align: center;
+}
+
+header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  padding: 12px;
+}
+
+/* ==============================
+   AUTH PAGES
+============================== */
+
+.auth-container {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(41, 43, 99, 0.09);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #292b63;
+  margin-bottom: 10px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.form-card label {
+  font-weight: 600;
+  color: #393a64;
+  display: block;
+  margin-bottom: 7px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e1e3ed;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  background: #fafaff;
+  transition: 0.3s;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  border-color: #5148c8;
+  background: white;
+  box-shadow: 0 0 0 3px #5148c81a;
+}
+
+.form-card button {
+  background: #5148c8;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-card button:hover {
+  background: #39329c;
+  transform: translateY(-2px);
+}
+
+.form-card p {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+}
+
+.form-card a {
+  color: #5148c8;
+  font-weight: 600;
+}
+
+/* ==============================
+   ADD SESSION
+============================== */
+
+.add-session {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(41, 43, 99, 0.08);
+}
+
+.add-session h2 {
+  text-align: center;
+  color: #292b63;
+  margin-bottom: 28px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.add-session label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #393a64;
+}
+
+.add-session input,
+.add-session select,
+.add-session textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e1e3ed;
+  border-radius: 9px;
+  background: #fafaff;
+  margin-bottom: 18px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.add-session input:focus,
+.add-session select:focus,
+.add-session textarea:focus {
+  border-color: #5148c8;
+  background: white;
+  box-shadow: 0 0 0 3px #5148c81a;
+}
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard {
+  padding: 40px 6%;
+}
+
+.welcome {
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #292b63;
+}
+
+.welcome p {
+  color: #85859b;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+/* ==============================
+   SUMMARY CARDS
+============================== */
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.summary-card,
+.session-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #eeeef6;
+  box-shadow: 0 4px 18px rgba(41, 43, 99, 0.05);
+  transition: all 0.3s ease;
+}
+
+.summary-card:hover,
+.session-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(41, 43, 99, 0.10);
+}
+
+.summary-card h2 {
+  color: #5148c8;
+  margin-top: 12px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.summary-card h5 {
+  color: #77778e;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ==============================
+   PROGRESS SECTION
+============================== */
+
+.progress-section {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  margin-bottom: 35px;
+  border: 1px solid #eeeef6;
+  box-shadow: 0 4px 18px rgba(41, 43, 99, 0.05);
+}
+
+.progress-section h3 {
+  color: #292b63;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e9e8f5;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5148c8, #8b83f5);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+/* ==============================
+   STUDY SESSIONS
+============================== */
+
+.session-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.session-heading h3 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #292b63;
+}
+
+.session-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.session-card h3,
+.session-card h5 {
+  color: #292b63;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.session-card p {
+  margin: 10px 0;
+  color: #77778e;
+  font-size: 14px;
+}
+
+.session-card strong {
+  color: #393a64;
+}
+
+/* ==============================
+   STATUS BADGES
+============================== */
+
+.status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  margin: 10px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.due-now {
+  background: #fff0c7;
+  color: #986300;
+}
+
+.overdue {
+  background: #ffe1e1;
+  color: #c03939;
+}
+
+.completed {
+  background: #dcf7e5;
+  color: #23834a;
+}
+
+.upcoming {
+  background: #e3ebff;
+  color: #355caa;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.actions a {
+  background: #eeedff;
+  color: #5148c8;
+  padding: 10px 15px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.actions a:hover {
+  background: #dcd9ff;
+}
+
+button,
+.add-btn {
+  background: #5148c8;
+  color: white;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover,
+.add-btn:hover {
+  background: #39329c;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+.delete-btn:hover {
+  background: #b02a37;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #292b63;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+/* ==============================
+   ALERT MESSAGES
+============================== */
+
+.alert {
+  padding: 13px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 35px;
+  color: #85859b;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eeeef6;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #85859b;
+  margin-top: 35px;
+  border-top: 1px solid #e9e9f2;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 992px) {
+
+  .summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .session-list {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .session-heading {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .dashboard {
+    padding: 25px 4%;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    padding: 25px;
+  }
+
+  .add-session {
+    margin: 20px 10px;
+    padding: 22px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .navbar a {
+    margin: 5px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+
+  .dashboard {
+    padding: 20px 4%;
+  }
+
+  .summary-card {
+    padding: 20px;
+  }
+
+}
